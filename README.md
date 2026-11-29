@@ -2,7 +2,7 @@
 
 **Conectando quem quer ajudar a quem transforma realidades.**
 
-![Banner ou Tela Inicial do Voluntarize](voluntarize-projeto/codigo/public/assets/images/logo/logo-horizontal.png)
+![Banner ou Tela Inicial do Voluntarize](./codigo/public/assets/images/logo/logo-horizontal.png)
 
 O **Voluntarize** é uma plataforma web desenvolvida para aproximar voluntários de Organizações Não Governamentais (ONGs), centralizando oportunidades de ação social, divulgação de causas e gestão de engajamento em um ambiente intuitivo.
 
