@@ -1,4 +1,4 @@
-# Voluntarize 🤝
+# Voluntarize
 
 **Conectando quem quer ajudar a quem transforma realidades.**
 
@@ -8,7 +8,7 @@ O **Voluntarize** é uma plataforma web desenvolvida para aproximar voluntários
 
 > 📌 **Nota sobre este repositório:** Este projeto foi desenvolvido originalmente em equipe durante o 1º período do curso de **Engenharia de Software na PUC Minas** . Esta cópia foi publicada aqui com o objetivo de compor o meu portfólio pessoal, preservando o código completo da aplicação.
 > 
-> 🔗 **[Acesse o repositório original da equipe no GitHub Classroom]((https://github.com/ICEI-PUC-Minas-PMGES-TI/pmg-es-2026-1-ti1-0438100-equipe-voluntarize))**
+> 🔗 **[Acesse o repositório original da equipe no GitHub Classroom](https://github.com/ICEI-PUC-Minas-PMGES-TI/pmg-es-2026-1-ti1-0438100-equipe-voluntarize)**
 
 ---
 
